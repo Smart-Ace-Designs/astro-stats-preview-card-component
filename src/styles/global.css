@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-lexend-deca);
+}
+
+@theme {
+  /* Primary */
+  --color-theme-navy-950: hsl(233, 47%, 7%); /* main background */
+  --color-theme-blue-950: hsl(244, 37%, 16%); /* card background */
+  --color-theme-purple-950: hsl(277, 64%, 61%); /* accent */
+
+  /* 
+  Neutral
+    Main heading, stats: text-theme-white
+    Main paragraph: text-theme-white/75
+    Stat headings: text-theme-white/60
+  */
+  --color-theme-white: hsl(0, 0%, 100%);
+}
