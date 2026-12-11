@@ -4,7 +4,7 @@ import { Image } from "astro:assets";
 import MainLayout from "@/layouts/MainLayout.astro";
 
 import HeaderMobile from "@/assets/image-header-mobile.jpg";
-// import HeaderDesktop from "@/assets/image-header-desktop.jpg";
+import HeaderDesktop from "@/assets/image-header-desktop.jpg";
 ---
 
 <MainLayout
@@ -12,23 +12,31 @@ import HeaderMobile from "@/assets/image-header-mobile.jpg";
   description="A stats preview card component challenge from Frontend Mentor."
 >
   <main class="flex min-h-dvh items-center justify-center text-[0.9375rem]">
-    <article class="max-w-81.25 bg-theme-blue-950">
-      <div class="bg-theme-purple-950">
+    <article class="max-w-81.25 rounded-lg bg-theme-blue-950">
+      <div class="overflow-hidden rounded-t-lg bg-theme-purple-950">
         <Image
           src={HeaderMobile}
-          class="h-full w-full object-cover opacity-75 mix-blend-multiply"
+          class="object-cover opacity-75 mix-blend-multiply"
           alt="Team participating in an office meeting"
           loading={"eager"}
           width={645}
           height={480}
         />
+        <!-- <Image
+          src={HeaderMobile}
+          class="h-full w-full object-cover opacity-75 mix-blend-multiply"
+          alt="Team participating in an office meeting"
+          loading={"eager"}
+          width={540}
+          height={460}
+        /> -->
       </div>
-      <div class="p-10 text-center">
-        <h1 class="text-[1.75rem] leading-8 font-bold text-theme-white">
+      <div class="px-7 py-10 text-center">
+        <h1 class="mb-4.25 text-[1.75rem] leading-8 font-bold text-theme-white">
           Get <span class="text-theme-purple-950">insights</span> that help your business grow.
         </h1>
 
-        <p class="mb-10 text-center text-theme-white/75">
+        <p class="mb-8 text-center leading-6.5 text-theme-white/75">
           Discover the benefits of data analytics and make better decisions regarding revenue,
           customer experience, and overall efficiency.
         </p>
@@ -43,7 +51,7 @@ import HeaderMobile from "@/assets/image-header-mobile.jpg";
             <span class="text-xs tracking-widest text-theme-white/60 uppercase"> templates </span>
           </li>
           <li class="flex flex-col gap-y-2">
-            <span class="text-2xl text-theme-white">12m+</span>
+            <span class="text-2xl text-theme-white">12M+</span>
             <span class="text-xs tracking-widest text-theme-white/60 uppercase"> queries </span>
           </li>
         </ul>
