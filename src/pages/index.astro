@@ -16,12 +16,12 @@ const desktopOptimized = await getImage({ src: HeaderDesktop, format: "webp" });
 >
   <main class="flex min-h-dvh items-center justify-center p-6 text-[0.9375rem]">
     <article
-      class="grid w-full max-w-275 grid-cols-1 overflow-hidden rounded-lg bg-theme-blue-950 md:grid-cols-2 md:grid-rows-1 lg:h-111.25"
+      class="grid w-full max-w-275 grid-cols-1 overflow-hidden rounded-lg bg-theme-blue-950 md:grid-cols-2 md:grid-rows-1"
     >
       <div class="min-h-0 bg-theme-purple-950 md:order-2 md:h-full">
         <picture class="block h-full w-full">
           <source
-            media="(max-width: 767px)"
+            media="(max-width: 767)"
             srcset={mobileOptimized.src}
             width={mobileOptimized.attributes.width}
             height={mobileOptimized.attributes.height}
@@ -38,7 +38,7 @@ const desktopOptimized = await getImage({ src: HeaderDesktop, format: "webp" });
         </picture>
       </div>
 
-      <div class="px-7 py-10 text-center sm:py-18 md:px-14 lg:order-1 lg:text-left xl:px-20">
+      <div class="px-7 py-10 text-center sm:py-17 lg:order-1 lg:px-17 lg:text-left">
         <h1
           class="mb-4.25 text-[1.75rem] leading-8 font-bold text-theme-white lg:mb-6.5 lg:text-4xl lg:leading-11"
         >
