@@ -15,10 +15,10 @@ const desktopOptimized = await getImage({ src: HeaderDesktop, format: "webp" });
   description="A stats preview card component challenge from Frontend Mentor."
 >
   <main class="flex min-h-dvh items-center justify-center p-6 text-[0.9375rem]">
-    <article class="grid w-full max-w-275 grid-cols-1 rounded-lg bg-theme-blue-950 md:grid-cols-2">
-      <div
-        class="overflow-hidden rounded-t-lg bg-theme-purple-950 md:order-2 md:rounded-t-none md:rounded-r-lg"
-      >
+    <article
+      class="grid w-full max-w-275 grid-cols-1 overflow-hidden rounded-lg bg-theme-blue-950 md:h-111.25 md:grid-cols-2 md:grid-rows-1"
+    >
+      <div class="min-h-0 bg-theme-purple-950 md:order-2 md:h-full">
         <picture class="block h-full w-full">
           <source
             media="(max-width: 767px)"
@@ -38,26 +38,28 @@ const desktopOptimized = await getImage({ src: HeaderDesktop, format: "webp" });
         </picture>
       </div>
 
-      <div class="px-7 py-10 text-center md:order-1">
-        <h1 class="mb-4.25 text-[1.75rem] leading-8 font-bold text-theme-white">
+      <div class="px-7 py-10 text-center md:order-1 md:px-20 md:py-18 md:text-left">
+        <h1
+          class="mb-4.25 text-[1.75rem] leading-8 font-bold text-theme-white md:mb-6.5 md:text-4xl md:leading-11"
+        >
           Get <span class="text-theme-purple-950">insights</span> that help your business grow.
         </h1>
 
-        <p class="mb-8 text-center leading-6.5 text-theme-white/75">
+        <p class="mb-8 leading-6.5 text-theme-white/75 md:mb-16.75">
           Discover the benefits of data analytics and make better decisions regarding revenue,
           customer experience, and overall efficiency.
         </p>
 
-        <ul class="flex flex-col space-y-6 font-display md:flex-row">
-          <li class="flex flex-col gap-y-2">
+        <ul class="flex flex-col gap-6 font-display md:flex-row md:justify-between">
+          <li class="flex flex-col gap-y-2 md:gap-y-1">
             <span class="text-2xl text-theme-white">10k+</span>
             <span class="text-xs tracking-widest text-theme-white/60 uppercase"> companies </span>
           </li>
-          <li class="flex flex-col gap-y-2">
+          <li class="flex flex-col gap-y-2 md:gap-y-1">
             <span class="text-2xl text-theme-white">314</span>
             <span class="text-xs tracking-widest text-theme-white/60 uppercase"> templates </span>
           </li>
-          <li class="flex flex-col gap-y-2">
+          <li class="flex flex-col gap-y-2 md:gap-y-1">
             <span class="text-2xl text-theme-white">12M+</span>
             <span class="text-xs tracking-widest text-theme-white/60 uppercase"> queries </span>
           </li>
