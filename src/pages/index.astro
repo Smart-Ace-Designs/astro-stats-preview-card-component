@@ -21,9 +21,13 @@ const desktopOptimized = await getImage({ src: HeaderDesktop, format: "webp" });
       <div
         class="overflow-hidden rounded-t-lg bg-theme-purple-950 md:order-2 md:rounded-t-none md:rounded-r-lg"
       >
-        <picture>
-          <source media="(max-width: 767px)" srcset={mobileOptimized.src} />
-          <source media="(min-width: 768px)" srcset={desktopOptimized.src} />
+        <picture class="block h-full w-full">
+          <source
+            media="(max-width: 767px)"
+            srcset={mobileOptimized.src}
+            width={mobileOptimized.attributes.width}
+            height={mobileOptimized.attributes.height}
+          />
 
           <img
             src={desktopOptimized.src}
